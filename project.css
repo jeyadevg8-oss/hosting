@@ -1,0 +1,26 @@
+.one{
+
+    background-color: black;
+    color: white;
+}
+
+.two{
+
+
+    background-color: black;
+    color:white;
+
+
+}
+
+.two:hover{
+
+    color: grey;
+
+}
+
+.Three{
+
+    background-color: black;
+    color: black;
+}
